@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Future of Retail Summit 2026",
+    "event_type": "congress",
+    "date": "2026-08-18",
+    "location": "Amsterdam, Netherlands",
+    "organizer": "Retail Leaders Network",
+    "organizer_website": "https://retailleaders.example",
+    "source_url": "data/demo_sources/event_directory.html",
+    "description": "A business event for retail leaders, sponsors and partners with multiple stage sessions and networking.",
+    "attendance": 1500,
+    "detail_source_path": "data/demo_sources/future-retail-summit.html",
+    "source_name": "demo_json"
+  },
+  {
+    "name": "LaunchPad Mobility Expo",
+    "event_type": "product launch",
+    "date": "2026-07-24",
+    "location": "Rotterdam, Netherlands",
+    "organizer": "LaunchPad Mobility",
+    "organizer_website": "https://launchpadmobility.example",
+    "source_url": "data/demo_sources/event_directory.html",
+    "description": "High-visibility launch event with live demos, media moments, sponsor activations and social-first content opportunities.",
+    "attendance": 900,
+    "detail_source_path": "data/demo_sources/launchpad-mobility-expo.html",
+    "source_name": "demo_json"
+  },
+  {
+    "name": "Benelux Commerce Festival",
+    "event_type": "festival",
+    "date": "2026-09-03",
+    "location": "Antwerp, Belgium",
+    "organizer": "Benelux Events Co",
+    "organizer_website": "https://beneluxevents.example",
+    "source_url": "data/demo_sources/ticketing_dynamic.html",
+    "description": "Festival listing with music, expo space and sponsor activations.",
+    "attendance": 5000,
+    "source_name": "demo_json"
+  },
+  {
+    "name": "Enterprise AI Summit",
+    "event_type": "summit",
+    "date": "2026-08-05",
+    "location": "Utrecht, Netherlands",
+    "organizer": "Enterprise Tech Forum",
+    "organizer_website": "https://enterprisetechforum.example",
+    "source_url": "https://example.com/enterprise-ai-summit",
+    "description": "A sponsor-backed summit with a media page, social activity and strong partner ecosystem.",
+    "attendance": 2200,
+    "source_name": "demo_json"
+  },
+  {
+    "name": "Corporate Impact Day",
+    "event_type": "corporate event",
+    "date": "2026-07-10",
+    "location": "Eindhoven, Netherlands",
+    "organizer": "Impact Works",
+    "organizer_website": "https://impactworks.example",
+    "source_url": "https://example.com/corporate-impact-day",
+    "description": "Corporate gathering with sponsor partners, internal comms, keynote sessions and previous event video coverage.",
+    "attendance": 650,
+    "source_name": "demo_json"
+  }
+]

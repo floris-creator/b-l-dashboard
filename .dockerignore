@@ -1,0 +1,12 @@
+.git
+.gitignore
+.pytest_cache
+.pycache
+.venv
+venv
+.DS_Store
+node_modules
+__pycache__
+tests
+docs
+data/exports/handover

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dynamic Ticketing Feed</title>
+  </head>
+  <body>
+    <section id="events"></section>
+    <script>
+      const events = [
+        {
+          name: "Future of Retail Summit 2026",
+          type: "Congress",
+          startDate: "2026-08-19",
+          city: "Amsterdam",
+          country: "Netherlands",
+          organizer: "Retail Leaders Network",
+          website: "https://retailleaders.example",
+          attendance: "1600",
+          summary: "Second listing for the summit with sponsor sessions and media exposure."
+        },
+        {
+          name: "Benelux Commerce Festival",
+          type: "Festival",
+          startDate: "2026-09-03",
+          city: "Antwerp",
+          country: "Belgium",
+          organizer: "Benelux Events Co",
+          website: "https://beneluxevents.example",
+          attendance: "5000",
+          summary: "Festival listing with music, expo space and sponsor activations."
+        }
+      ];
+
+      const container = document.getElementById("events");
+      for (const event of events) {
+        const article = document.createElement("article");
+        article.setAttribute("data-ticket-event", "");
+        article.setAttribute("data-start-date", event.startDate);
+        article.setAttribute("data-city", event.city);
+        article.setAttribute("data-country", event.country);
+        article.setAttribute("data-organizer", event.organizer);
+        article.setAttribute("data-website", event.website);
+        article.setAttribute("data-attendance", event.attendance);
+        article.innerHTML = `
+          <h2 class="ticket-event-name">${event.name}</h2>
+          <p class="ticket-event-type">${event.type}</p>
+          <p class="ticket-event-summary">${event.summary}</p>
+        `;
+        container.appendChild(article);
+      }
+    </script>
+  </body>
+</html>
